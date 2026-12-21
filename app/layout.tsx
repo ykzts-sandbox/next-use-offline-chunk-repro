@@ -1,0 +1,16 @@
+import { OfflineStatus } from "./offline-status";
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body>
+        <OfflineStatus />
+        {children}
+      </body>
+    </html>
+  );
+}

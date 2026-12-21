@@ -1,0 +1,5 @@
+# Bug reports must be verified against the latest next@canary, which is
+# usually younger than pnpm's default minimumReleaseAge (24 hours).
+minimumReleaseAgeExclude:
+  - next
+  - "@next/*"
